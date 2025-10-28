@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riquísimos Waffles</title>
+  <style>
+    body {
+      background-color: #b3e5fc;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+
+    .bubble {
+      background-color: white;
+      border-radius: 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      padding: 30px;
+      width: 90%;
+      max-width: 1000px;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Brush Script MT', cursive;
+      color: #222;
+      font-size: 2.8em;
+      margin-bottom: 30px;
+    }
+
+    .waffle-section {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .waffle {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .waffle img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      background-color: #ccc;
+    }
+
+    .details {
+      text-align: left;
+      max-width: 400px;
+    }
+
+    .rgb-title {
+      font-size: 1.6em;
+      font-weight: bold;
+      margin-bottom: 10px;
+      display: inline-block;
+      background: linear-gradient(
+        to right,
+        red,
+        orange,
+        yellow,
+        green,
+        cyan,
+        blue,
+        violet
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    ul {
+      list-style-type: "• ";
+      padding-left: 20px;
+      margin: 5px 0;
+    }
+
+    li {
+      color: #222;
+      font-size: 1em;
+    }
+
+    .optional {
+      font-style: italic;
+      color: #333;
+      margin-top: 10px;
+    }
+
+    .price {
+      color: green;
+      font-weight: bold;
+      margin-top: 8px;
+      font-size: 1.2em;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #222;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-top: 30px;
+      font-weight: bold;
+      transition: transform 0.2s, background-color 0.3s;
+    }
+
+    .button:hover {
+      transform: scale(1.07);
+      background-color: #444;
+    }
+
+    @media (max-width: 768px) {
+      .waffle {
+        flex-direction: column;
+      }
+
+      .waffle img {
+        width: 90%;
+        height: auto;
+      }
+
+      .details {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bubble">
+    <h1>Riquísimos Waffles</h1>
+
+    <div class="waffle-section">
+
+      <!-- 🧇 Waffle Completo -->
+      <div class="waffle">
+        <img src="imagen1.jpeg" alt="Waffle completo (coloca tu imagen aquí)" />
+        <div class="details">
+          <div class="rgb-title">Waffle Completo</div>
+          <ul>
+            <li>2 frutas</li>
+            <li>Leche condensada</li>
+            <li>1 miel</li>
+            <li>Nutella o Crema Batida</li>
+            <li>Anicillo</li>
+            <li>Esencia de fresa o dulce de leche</li>
+          </ul>
+          <div class="optional">(Todo es opcional)</div>
+          <div class="price">Q25</div>
+        </div>
+      </div>
+
+      <!-- 🧇 Waffle Simple -->
+      <div class="waffle">
+        <img src="imagen2.jpeg" alt="Waffle simple (coloca tu imagen aquí)" />
+        <div class="details">
+          <div class="rgb-title">Waffle Simple</div>
+          <ul>
+            <li>1 miel</li>
+            <li>1 fruta</li>
+            <li>Leche condensada</li>
+          </ul>
+          <div class="optional">(Todo es opcional)</div>
+          <div class="price">Q15</div>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="ingredientes.html" class="button">Ver más ingredientes</a>
+  </div>
+</body>
+</html>
